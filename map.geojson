@@ -3314,39 +3314,57 @@
       "type": "Feature"
     },
     {
-      "type": "Feature",
       "geometry": {
-        "type": "Point",
         "coordinates": [
           -111.6430493,
           41.7983926
-        ]
+        ],
+        "type": "Point"
       },
       "properties": {
         "caption": "Dixie National Forest between mile marker 16 and 17",
         "image": "https://raw.githubusercontent.com/justhappytobehereco/sticker-map-data/main/images/recs0uENzadZaJsg0.webp",
-        "record_id": "recs0uENzadZaJsg0",
         "location": "Utah Scenic Byway 14",
+        "location_format": "address_text",
         "location_source": "airtable_address_geocoded",
-        "location_format": "address_text"
-      }
+        "record_id": "recs0uENzadZaJsg0"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -111.35585833333333,
+          38.32571388888889
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "caption": "Camera stand at entrance to Capitol Reef National Park",
+        "image": "https://raw.githubusercontent.com/justhappytobehereco/sticker-map-data/main/images/recLnJbPHk3xsbVZh.webp",
+        "location": "38.325714, -111.355858",
+        "location_format": "latitude_longitude",
+        "location_source": "photo_exif_gps",
+        "record_id": "recLnJbPHk3xsbVZh"
+      },
+      "type": "Feature"
     },
     {
       "type": "Feature",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -111.35585833333333,
-          38.32571388888889
+          -80.8045138,
+          35.2479133
         ]
       },
       "properties": {
-        "caption": "Camera stand at entrance to Capitol Reef National Park",
-        "image": "https://raw.githubusercontent.com/justhappytobehereco/sticker-map-data/main/images/recLnJbPHk3xsbVZh.webp",
-        "record_id": "recLnJbPHk3xsbVZh",
-        "location": "38.325714, -111.355858",
-        "location_source": "photo_exif_gps",
-        "location_format": "latitude_longitude"
+        "caption": "on the intersection outside “the blind pig”",
+        "image": "https://raw.githubusercontent.com/justhappytobehereco/sticker-map-data/main/images/reczLa6vkJxO2CQwO.webp",
+        "record_id": "reczLa6vkJxO2CQwO",
+        "location": "453 E 36th St\nCharlotte, NC  28205\nUnited States",
+        "location_source": "airtable_address_geocoded",
+        "location_format": "address_text"
       }
     }
   ]
