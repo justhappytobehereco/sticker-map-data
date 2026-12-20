@@ -3314,22 +3314,22 @@
       "type": "Feature"
     },
     {
+      "type": "Feature",
       "geometry": {
+        "type": "Point",
         "coordinates": [
-          -111.6430493,
-          41.7983926
-        ],
-        "type": "Point"
+          -112.8582905,
+          37.5706356
+        ]
       },
       "properties": {
         "caption": "Dixie National Forest between mile marker 16 and 17",
         "image": "https://raw.githubusercontent.com/justhappytobehereco/sticker-map-data/main/images/recs0uENzadZaJsg0.webp",
-        "location": "Utah Scenic Byway 14",
-        "location_format": "address_text",
+        "record_id": "recs0uENzadZaJsg0",
+        "location": "37°34'15.0\"N 112°51'29.2\"W",
         "location_source": "airtable_address_geocoded",
-        "record_id": "recs0uENzadZaJsg0"
-      },
-      "type": "Feature"
+        "location_format": "address_text"
+      }
     },
     {
       "geometry": {
@@ -3350,22 +3350,22 @@
       "type": "Feature"
     },
     {
-      "type": "Feature",
       "geometry": {
-        "type": "Point",
         "coordinates": [
           -80.8045138,
           35.2479133
-        ]
+        ],
+        "type": "Point"
       },
       "properties": {
         "caption": "on the intersection outside “the blind pig”",
         "image": "https://raw.githubusercontent.com/justhappytobehereco/sticker-map-data/main/images/reczLa6vkJxO2CQwO.webp",
-        "record_id": "reczLa6vkJxO2CQwO",
         "location": "453 E 36th St\nCharlotte, NC  28205\nUnited States",
+        "location_format": "address_text",
         "location_source": "airtable_address_geocoded",
-        "location_format": "address_text"
-      }
+        "record_id": "reczLa6vkJxO2CQwO"
+      },
+      "type": "Feature"
     }
   ]
 }
